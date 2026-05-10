@@ -1,0 +1,6 @@
+pillow
+exifread
+rich
+typer
+pypdf
+python-docx
